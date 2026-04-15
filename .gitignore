@@ -1,0 +1,12 @@
+# Same deliverables already at repo root
+Autonomous Enterprise Decision Intelligence Using Agentic AI Final/
+
+desktop.ini
+Thumbs.db
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
